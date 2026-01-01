@@ -24,7 +24,7 @@ jobs:
       contents: read  # Use 'write' if modifications to the repo are required
     steps:
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Check GitHub Status
         uses: dduzgun-security/secure-code-game-action@v2.0
